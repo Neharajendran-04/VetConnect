@@ -1,0 +1,409 @@
+
+{
+  "users": [
+    {
+      "fullname": "Alex Johnsons",
+      "email": "alex@gmail.com",
+      "phone": "8967785412",
+      "password": "vetConnect12",
+      "id": "u8cySmyhRns",
+      "role": "user",
+      "profileImage": "",
+      "createdAt": "04/10/2026",
+      "status": "Active"
+    },
+    {
+      "fullname": "Sarah William",
+      "email": "sara@gmail.com",
+      "phone": "6778563410",
+      "password": "saraVet@123",
+      "id": "nj4rxjysQc0",
+      "role": "user",
+      "profileImage": "",
+      "createdAt": "13/09/2026",
+      "status": "Active"
+    },
+    {
+      "fullname": "VetConnect Admin",
+      "email": "admin@vetconnect.com",
+      "phone": "0000000000",
+      "password": "admin123",
+      "role": "admin",
+      "id": "admin01",
+      "profileImage": "",
+      "createdAt": "12/10/2026",
+      "status": "Active"
+    },
+    {
+      "fullname": "Johnson",
+      "email": "johnson@gmail.com",
+      "phone": "123456789",
+      "password": "john@vetConnect123",
+      "role": "user",
+      "id": "92mSirUN7Cs",
+      "profileImage": "",
+      "createdAt": "29/11/2026",
+      "status": "Active"
+    }
+  ],
+  "pets": [
+    {
+      "name": "Bella",
+      "species": "Dog",
+      "breed": "Golden Retreiver",
+      "gender": "Female",
+      "dob": "2022-06-09",
+      "color": "Golden",
+      "weight": "24.5",
+      "microchipId": "VC-PET-1001",
+      "image": "https://images.unsplash.com/photo-1552053831-71594a27632d",
+      "notes": "Friendly and playful. Allergic to certain chicken-based foods.",
+      "userId": "u8cySmyhRns",
+      "id": "A55XArhCN6Y"
+    },
+    {
+      "name": "Milo",
+      "species": "Cat",
+      "breed": "Persian",
+      "gender": "Male",
+      "dob": "2024-10-09",
+      "color": "White",
+      "weight": "4.2",
+      "microchipId": "VC-PET-1010",
+      "image": "https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=800&q=80",
+      "notes": "Indoor cat. Requires regular grooming.",
+      "userId": "u8cySmyhRns",
+      "id": "Jb59MbVfd60"
+    },
+    {
+      "name": "Max",
+      "species": "Cat",
+      "breed": "Himalayan",
+      "gender": "Female",
+      "dob": "2025-06-29",
+      "color": "White",
+      "weight": "10",
+      "microchipId": "VC-PET-1008",
+      "image": "https://d2zp5xs5cp8zlg.cloudfront.net/image-83814-800.jpg",
+      "notes": "Calm indoor cat. Regular health checkups recommended.",
+      "userId": "u8cySmyhRns",
+      "id": "MZW_auzmmOM"
+    },
+    {
+      "name": "Coco",
+      "species": "Dog",
+      "breed": "Labrador Retriever",
+      "gender": "Female",
+      "dob": "2021-08-15",
+      "color": "Black",
+      "weight": "26.8",
+      "microchipId": "VC-PET-1011",
+      "image": "https://images.unsplash.com/photo-1552053831-71594a27632d",
+      "notes": "Active and friendly. Enjoys outdoor activities.",
+      "userId": "nj4rxjysQc0",
+      "id": "PET-SARAH-01"
+    },
+    {
+      "name": "Simba",
+      "species": "Cat",
+      "breed": "Maine Coon",
+      "gender": "Male",
+      "dob": "2023-04-21",
+      "color": "Brown",
+      "weight": "6.1",
+      "microchipId": "VC-PET-1012",
+      "image": "https://images.unsplash.com/photo-1518791841217-8f162f1e1131",
+      "notes": "Healthy indoor cat. Needs regular dental care.",
+      "userId": "nj4rxjysQc0",
+      "id": "PET-SARAH-02"
+    },
+    {
+      "name": "Rocky",
+      "species": "Dog",
+      "breed": "Beagle",
+      "gender": "Male",
+      "dob": "2023-11-05",
+      "color": "Tricolor",
+      "weight": "12.4",
+      "microchipId": "VC-PET-1013",
+      "image": "https://images.unsplash.com/photo-1507146426996-ef05306b995a",
+      "notes": "Energetic and playful. No known allergies.",
+      "userId": "92mSirUN7Cs",
+      "id": "PET-JOHN-01"
+    }
+  ],
+  "vets": [
+    {
+      "id": "1",
+      "name": "Dr. Emily Carter",
+      "specialty": "General Veterinarian",
+      "clinic": "VetConnect Animal Clinic",
+      "experience": "8 years experience",
+      "rating": 4.9,
+      "reviews": 124,
+      "availability": "Available",
+      "image": "https://randomuser.me/api/portraits/women/44.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Dr. James Wilson",
+      "specialty": "Veterinary Surgeon",
+      "clinic": "Happy Paws Veterinary Clinic",
+      "experience": "6 years experience",
+      "rating": 4.8,
+      "reviews": 98,
+      "availability": "Available",
+      "image": "https://randomuser.me/api/portraits/men/32.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Dr. Sophia Miller",
+      "specialty": "Pet Dermatologist",
+      "clinic": "Care & Cure Animal Hospital",
+      "experience": "10 years experience",
+      "rating": 4.9,
+      "reviews": 156,
+      "availability": "Available",
+      "image": "https://randomuser.me/api/portraits/women/68.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Dr. Daniel Thomas",
+      "specialty": "Veterinary Physician",
+      "clinic": "VetConnect Animal Clinic",
+      "experience": "5 years experience",
+      "rating": 4.7,
+      "reviews": 87,
+      "availability": "Available",
+      "image": "https://randomuser.me/api/portraits/men/45.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Dr. Olivia Brown",
+      "specialty": "Veterinary Dentist",
+      "clinic": "Pawsome Pet Care",
+      "experience": "7 years experience",
+      "rating": 4.8,
+      "reviews": 114,
+      "availability": "Fully Booked",
+      "image": "https://randomuser.me/api/portraits/women/29.jpg"
+    },
+    {
+  "id": "6",
+  "name": "Dr. Michael Anderson",
+  "specialty": "Veterinary Cardiologist",
+  "clinic": "VetConnect Animal Clinic",
+  "experience": "9 years experience",
+  "rating": 4.9,
+  "reviews": 142,
+  "availability": "Available",
+  "image": "https://randomuser.me/api/portraits/men/52.jpg"
+},
+{
+  "id": "7",
+  "name": "Dr. Rachel Green",
+  "specialty": "Veterinary Ophthalmologist",
+  "clinic": "Happy Paws Veterinary Clinic",
+  "experience": "7 years experience",
+  "rating": 4.8,
+  "reviews": 106,
+  "availability": "Fully Booked",
+  "image": "https://randomuser.me/api/portraits/women/52.jpg"
+},
+{
+  "id": "8",
+  "name": "Dr. David Miller",
+  "specialty": "Veterinary Orthopedic Surgeon",
+  "clinic": "Care & Cure Animal Hospital",
+  "experience": "12 years experience",
+  "rating": 4.9,
+  "reviews": 178,
+  "availability": "Available",
+  "image": "https://randomuser.me/api/portraits/men/62.jpg"
+},
+{
+  "id": "9",
+  "name": "Dr. Anita Sharma",
+  "specialty": "Veterinary Nutritionist",
+  "clinic": "Pawsome Pet Care",
+  "experience": "6 years experience",
+  "rating": 4.7,
+  "reviews": 91,
+  "availability": "Available",
+  "image": "https://randomuser.me/api/portraits/women/63.jpg"
+},
+{
+  "id": "10",
+  "name": "Dr. Robert Taylor",
+  "specialty": "Veterinary Neurologist",
+  "clinic": "VetConnect Animal Clinic",
+  "experience": "11 years experience",
+  "rating": 4.8,
+  "reviews": 135,
+  "availability": "Fully Booked",
+  "image": "https://randomuser.me/api/portraits/men/75.jpg"
+}
+  ],
+  "appointments": [
+    {
+      "userId": "u8cySmyhRns",
+      "petId": "Jb59MbVfd60",
+      "vetId": "2",
+      "appointmentDate": "2026-11-10",
+      "appointmentTime": "10:00 AM",
+      "appointmentType": "Home Visit",
+      "reason": "Routine health checkup",
+      "status": "Completed",
+      "id": "xihrVsA_z70"
+    },
+    {
+      "userId": "u8cySmyhRns",
+      "petId": "A55XArhCN6Y",
+      "vetId": "1",
+      "appointmentDate": "2026-11-11",
+      "appointmentTime": "11:00 AM",
+      "appointmentType": "Home Visit",
+      "reason": "General health consultation",
+      "status": "Cancelled",
+      "id": "DRY50scFDOA"
+    },
+    {
+      "userId": "u8cySmyhRns",
+      "petId": "A55XArhCN6Y",
+      "vetId": "1",
+      "appointmentDate": "2026-11-20",
+      "appointmentTime": "09:30 AM",
+      "appointmentType": "In-Clinic Visit",
+      "reason": "Follow-up consultation",
+      "status": "Completed",
+      "id": "JMDsoWGFK8U"
+    },
+    {
+      "userId": "u8cySmyhRns",
+      "petId": "Jb59MbVfd60",
+      "vetId": "4",
+      "appointmentDate": "2026-11-25",
+      "appointmentTime": "10:30 AM",
+      "appointmentType": "In-Clinic Visit",
+      "reason": "Vaccination follow-up",
+      "status": "Completed",
+      "id": "xdsCZp3HjGs"
+    },
+    {
+      "userId": "u8cySmyhRns",
+      "petId": "MZW_auzmmOM",
+      "vetId": "4",
+      "appointmentDate": "2026-12-03",
+      "appointmentTime": "10:30 AM",
+      "appointmentType": "In-Clinic Visit",
+      "reason": "Medical checkup",
+      "status": "Completed",
+      "id": "62QYMPWtFtQ"
+    },
+    {
+      "userId": "u8cySmyhRns",
+      "petId": "A55XArhCN6Y",
+      "vetId": "3",
+      "appointmentDate": "2026-12-11",
+      "appointmentTime": "02:00 PM",
+      "appointmentType": "In-Clinic Visit",
+      "reason": "Skin irritation and allergy consultation",
+      "status": "Completed",
+      "id": "APT-ALEX-01"
+    },
+    {
+      "userId": "u8cySmyhRns",
+      "petId": "Jb59MbVfd60",
+      "vetId": "4",
+      "appointmentDate": "2026-12-27",
+      "appointmentTime": "10:30 AM",
+      "appointmentType": "In-Clinic Visit",
+      "reason": "Regular health checkup",
+      "status": "Confirmed",
+      "id": "APT-ALEX-02"
+    },
+    {
+      "userId": "nj4rxjysQc0",
+      "petId": "PET-SARAH-01",
+      "vetId": "1",
+      "appointmentDate": "2026-11-18",
+      "appointmentTime": "03:00 PM",
+      "appointmentType": "In-Clinic Visit",
+      "reason": "Routine health examination",
+      "status": "Completed",
+      "id": "APT-SARAH-01"
+    },
+    {
+      "userId": "nj4rxjysQc0",
+      "petId": "PET-SARAH-02",
+      "vetId": "5",
+      "appointmentDate": "2026-12-06",
+      "appointmentTime": "11:30 AM",
+      "appointmentType": "In-Clinic Visit",
+      "reason": "Dental examination",
+      "status": "Completed",
+      "id": "APT-SARAH-02"
+    },
+    {
+      "userId": "92mSirUN7Cs",
+      "petId": "PET-JOHN-01",
+      "vetId": "2",
+      "appointmentDate": "2026-12-15",
+      "appointmentTime": "04:00 PM",
+      "appointmentType": "Home Visit",
+      "reason": "General consultation",
+      "status": "Completed",
+      "id": "APT-JOHN-01"
+    }
+  ],
+  "messages": [
+    {
+      "name": "Alex Johnsons",
+      "email": "alex@gmail.com",
+      "message": "Is the clinic available for a consultation today?",
+      "date": "2026-11-30T05:30:29.800Z",
+      "status": "unread",
+      "id": "sUdqF3AmE2U"
+    },
+    {
+      "name": "Sarah William",
+      "email": "sara@gmail.com",
+      "message": "I would like to know if Dr. Olivia Brown is available this week.",
+      "date": "2026-11-30T05:38:15.106Z",
+      "status": "unread",
+      "id": "heqK-P3Krd4"
+    },
+    {
+      "name": "Rahul Menon",
+      "email": "rahul@gmail.com",
+      "message": "Do you provide home visit appointments?",
+      "date": "2026-11-30T05:40:03.349Z",
+      "status": "unread",
+      "id": "xreEbAwSCjY"
+    },
+    {
+      "name": "Ananya Thomas",
+      "email": "ananya@gmail.com",
+      "message": "I need to book a vaccination appointment for my dog.",
+      "date": "2026-11-30T05:45:03.885Z",
+      "status": "unread",
+      "id": "IUuuc409Rm4"
+    },
+    {
+      "name": "Michael Joseph",
+      "email": "michael@gmail.com",
+      "message": "What are the clinic timings for tomorrow?",
+      "date": "2026-11-30T05:45:30.189Z",
+      "status": "unread",
+      "id": "hljLVkWB6ag"
+    },
+    {
+      "name": "Priya Nair",
+      "email": "priya@gmail.com",
+      "message": "Can I book an appointment with a veterinary dermatologist?",
+      "date": "2026-11-30T05:48:25.028Z",
+      "status": "unread",
+      "id": "8HftZQolOX4"
+    }
+  ]
+}
