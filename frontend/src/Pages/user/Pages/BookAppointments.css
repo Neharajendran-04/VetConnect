@@ -1,0 +1,266 @@
+.vc-book-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5faf8;
+  color: #173f38;
+  font-family: "Manrope", sans-serif;
+}
+
+.vc-book-page * {
+  box-sizing: border-box;
+}
+
+.vc-book-main {
+  width: 100%;
+  padding: 24px;
+}
+
+.vc-book-main h1 {
+  margin: 0 0 20px;
+  font-size: 32px;
+  font-weight: 800;
+  color: #173f38;
+}
+
+.vc-book-main h2 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 800;
+  color: inherit;
+}
+
+.vc-book-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 20px;
+  align-items: start;
+}
+
+.vc-book-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.vc-book-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #e3ece9;
+  border-radius: 24px;
+}
+
+.vc-book-pets {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 12px;
+  max-height: 240px;
+  overflow-y: auto;
+  padding: 4px;
+}
+
+.vc-book-pet {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  padding: 10px;
+  border: 2px solid #e3ece9;
+  border-radius: 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.vc-book-pet img {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.vc-book-pet span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.vc-book-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.vc-book-field input,
+.vc-book-field select,
+.vc-book-field textarea {
+  width: 100%;
+  min-height: 46px;
+  padding: 0 14px;
+  border: 1px solid #cfded9;
+  border-radius: 14px;
+  background: #fff;
+  color: #173f38;
+  font: inherit;
+  font-weight: 400;
+}
+
+.vc-book-field textarea {
+  padding: 12px 14px;
+  resize: vertical;
+}
+
+.vc-book-times {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.vc-book-time {
+  position: relative;
+  padding: 11px 18px;
+  border: 1px solid #087f70;
+  border-radius: 22px;
+  color: #087f70;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.vc-book-time input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.vc-book-time:has(input:checked) {
+  background: #087f70;
+  color: #fff;
+}
+
+.vc-book-types {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.vc-book-type {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border: 2px solid #e3ece9;
+  border-radius: 18px;
+  cursor: pointer;
+}
+
+.vc-book-type svg {
+  flex-shrink: 0;
+  font-size: 22px;
+  color: #087f70;
+}
+
+.vc-book-type strong,
+.vc-book-type small {
+  display: block;
+}
+
+.vc-book-type small {
+  margin-top: 4px;
+  color: #5f756e;
+}
+
+.vc-book-pet:has(input:checked),
+.vc-book-type:has(input:checked) {
+  border-color: #087f70;
+  background: #f0faf6;
+}
+
+.vc-book-pet input,
+.vc-book-type input {
+  accent-color: #087f70;
+}
+
+.vc-book-page label:focus-within,
+.vc-book-page button:focus-visible,
+.vc-book-page a:focus-visible {
+  outline: 2px solid #63cdb5;
+  outline-offset: 2px;
+}
+
+.vc-book-summary {
+  position: sticky;
+  top: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 24px;
+  border-radius: 24px;
+  background: #173f38;
+  color: #fff;
+}
+
+.vc-book-summary > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.vc-book-summary strong {
+  text-align: right;
+}
+
+.vc-book-summary p {
+  margin: 0;
+  font-size: 12px;
+  color: #c5d8d2;
+}
+
+.vc-book-summary button {
+  min-height: 48px;
+  border: 0;
+  border-radius: 24px;
+  background: #63cdb5;
+  color: #173f38;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.vc-book-summary button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.vc-book-summary a {
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+}
+
+@media (max-width: 900px) {
+  .vc-book-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .vc-book-summary {
+    position: static;
+  }
+}
+
+@media (max-width: 550px) {
+  .vc-book-main {
+    padding: 12px;
+  }
+
+  .vc-book-types {
+    grid-template-columns: 1fr;
+  }
+}

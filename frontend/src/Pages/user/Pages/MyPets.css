@@ -1,0 +1,779 @@
+.vc-pets-layout {
+  min-height: 100vh;
+  display: flex;
+  background: #eef5f3;
+  color: #173f38;
+  font-family: "Manrope", sans-serif;
+}
+
+.vc-pets-main,
+.vc-pets-main *,
+.vc-pets-main *::before,
+.vc-pets-main *::after {
+  box-sizing: border-box;
+}
+
+.vc-pets-main {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 42px 36px 70px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.vc-pets-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.vc-pets-header-text {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.vc-pets-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #087f70;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.vc-pets-header h1 {
+  margin: 0;
+  color: #173f38;
+  font-size: clamp(29px, 3vw, 38px);
+  font-weight: 800;
+  letter-spacing: -1px;
+  line-height: 1.25;
+}
+
+.vc-pets-header p {
+  margin: 0;
+  color: #647b73;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.vc-pets-add-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  min-height: 49px;
+  padding: 14px 24px;
+  background: #087f70;
+  color: #fff;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 800;
+  transition: all 0.25s ease;
+}
+
+.vc-pets-add-button:hover {
+  background: #06695d;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(8, 127, 112, 0.16);
+}
+
+.vc-pets-summary {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  min-height: 135px;
+  padding: 28px 32px;
+  background: #087f70;
+  color: #fff;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(8, 127, 112, 0.09);
+}
+
+.vc-pets-summary-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 68px;
+  height: 68px;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 19px;
+  font-size: 27px;
+}
+
+.vc-pets-summary-content {
+  position: relative;
+  z-index: 1;
+}
+
+.vc-pets-summary-content h2 {
+  margin: 0;
+  color: #fff;
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.vc-pets-summary-content p {
+  margin: 7px 0 0;
+  color: #e5f5f0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.vc-pets-summary-decoration {
+  position: absolute;
+  right: 55px;
+  top: 50%;
+  transform: translateY(-50%) rotate(-15deg);
+  color: rgba(255, 255, 255, 0.08);
+  font-size: 125px;
+  pointer-events: none;
+}
+
+.vc-pets-toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.vc-pets-toolbar-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.vc-pets-toolbar-heading h2 {
+  margin: 0;
+  color: #173f38;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.vc-pets-toolbar-heading span {
+  color: #71877e;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.vc-pets-toolbar-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.vc-pets-filters {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.vc-pets-filter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 11px 19px;
+  background: #fff;
+  color: #526e64;
+  border: 1px solid #dceae5;
+  border-radius: 25px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.22s ease;
+}
+
+.vc-pets-filter:hover {
+  background: #e5f5ef;
+  color: #087f70;
+  border-color: #b8dcd0;
+}
+
+.vc-pets-filter.active {
+  background: #087f70;
+  color: #fff;
+  border-color: #087f70;
+}
+
+.vc-pets-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 320px;
+  max-width: 100%;
+  min-height: 46px;
+  padding: 12px 17px;
+  background: #fff;
+  border: 1px solid #dceae5;
+  border-radius: 25px;
+  color: #087f70;
+  transition: all 0.2s ease;
+}
+
+.vc-pets-search:focus-within {
+  border-color: #087f70;
+  box-shadow: 0 0 0 3px rgba(8, 127, 112, 0.09);
+}
+
+.vc-pets-search svg {
+  flex-shrink: 0;
+  font-size: 14px;
+}
+
+.vc-pets-search input {
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  background: transparent;
+  color: #173f38;
+  border: none;
+  outline: none;
+  font: inherit;
+  font-size: 13px;
+}
+
+.vc-pets-search input::placeholder {
+  color: #91a39b;
+}
+
+.vc-pets-search input::-webkit-search-cancel-button {
+  cursor: pointer;
+}
+
+.vc-pets-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 25px;
+}
+
+.vc-pets-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 430px;
+  background: #fff;
+  border: 1px solid rgba(8, 127, 112, 0.06);
+  border-radius: 23px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(23, 63, 56, 0.035);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.vc-pets-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(23, 63, 56, 0.09);
+}
+
+.vc-pets-card-banner {
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  height: 105px;
+  flex-shrink: 0;
+  padding: 17px 18px;
+  background: #dff0e9;
+}
+
+.vc-pets-card:nth-child(3n + 2) .vc-pets-card-banner {
+  background: #fdf0cf;
+}
+
+.vc-pets-card:nth-child(3n) .vc-pets-card-banner {
+  background: #e6eeee;
+}
+
+.vc-pets-card-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 13px;
+  background: rgba(255, 255, 255, 0.88);
+  color: #087f70;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: capitalize;
+}
+
+.vc-pets-photo {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 112px;
+  height: 112px;
+  flex-shrink: 0;
+  margin: -56px auto 0;
+  background: #fff;
+  border: 5px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 4px 15px rgba(23, 63, 56, 0.10);
+  overflow: hidden;
+}
+
+.vc-pets-placeholder {
+  position: absolute;
+  color: #9bbdb0;
+  font-size: 38px;
+}
+
+.vc-pets-photo img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.vc-pets-card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  padding: 17px 21px 21px;
+}
+
+.vc-pets-card-heading {
+  text-align: center;
+}
+
+.vc-pets-card-heading h2 {
+  margin: 0;
+  color: #173f38;
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.vc-pets-card-heading p {
+  margin: 5px 0 0;
+  color: #81948c;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.vc-pets-details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 23px;
+  padding: 17px 10px;
+  background: #f5f9f7;
+  border-radius: 15px;
+}
+
+.vc-pets-detail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  text-align: center;
+}
+
+.vc-pets-detail span {
+  color: #81948c;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.vc-pets-detail strong {
+  color: #173f38;
+  font-size: 12px;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.vc-pets-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 22px;
+}
+
+.vc-pets-details-button,
+.vc-pets-book-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 43px;
+  padding: 11px 15px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 800;
+  transition: all 0.22s ease;
+}
+
+.vc-pets-details-button {
+  background: #087f70;
+  color: #fff;
+}
+
+.vc-pets-details-button:hover {
+  background: #06695d;
+  color: #fff;
+}
+
+.vc-pets-details-button svg {
+  font-size: 11px;
+  transition: transform 0.2s ease;
+}
+
+.vc-pets-details-button:hover svg {
+  transform: translateX(4px);
+}
+
+.vc-pets-book-button {
+  background: #fff;
+  color: #087f70;
+  border: 1px solid #c9e1d8;
+}
+
+.vc-pets-book-button:hover {
+  background: #e8f6f0;
+  color: #06695d;
+  border-color: #a8d4c5;
+}
+
+.vc-pets-add-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 430px;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.45);
+  border: 2px dashed #b9d8cc;
+  border-radius: 23px;
+  text-align: center;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.vc-pets-add-card:hover {
+  background: #fff;
+  border-color: #087f70;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(23, 63, 56, 0.06);
+}
+
+.vc-pets-add-card-icon {
+  display: grid;
+  place-items: center;
+  width: 65px;
+  height: 65px;
+  margin-bottom: 20px;
+  background: #e0f1e9;
+  color: #087f70;
+  border-radius: 50%;
+  font-size: 23px;
+  transition: all 0.25s ease;
+}
+
+.vc-pets-add-card:hover .vc-pets-add-card-icon {
+  background: #087f70;
+  color: #fff;
+  transform: rotate(90deg);
+}
+
+.vc-pets-add-card h3 {
+  margin: 0;
+  color: #173f38;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.vc-pets-add-card p {
+  max-width: 210px;
+  margin: 10px 0 22px;
+  color: #71877e;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.vc-pets-add-card > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #087f70;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.vc-pets-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  padding: 40px 25px;
+  background: #fff;
+  border: 1px solid rgba(8, 127, 112, 0.05);
+  border-radius: 23px;
+  text-align: center;
+}
+
+.vc-pets-message > svg {
+  margin-bottom: 17px;
+  color: #087f70;
+  font-size: 36px;
+}
+
+.vc-pets-message-icon {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  margin-bottom: 19px;
+  background: #e3f3eb;
+  color: #087f70;
+  border-radius: 50%;
+  font-size: 27px;
+}
+
+.vc-pets-message h3 {
+  margin: 0;
+  color: #173f38;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.vc-pets-message p {
+  max-width: 350px;
+  margin: 10px 0 0;
+  color: #71877e;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.vc-pets-empty-button,
+.vc-pets-clear-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 12px 23px;
+  margin-top: 23px;
+  background: #087f70;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.vc-pets-empty-button:hover,
+.vc-pets-clear-button:hover {
+  background: #06695d;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.vc-pets-main :is(button, input, a):focus-visible {
+  outline: 3px solid #f2b63c;
+  outline-offset: 3px;
+}
+
+@media (max-width: 1100px) {
+  .vc-pets-main {
+    padding: 32px 24px 55px;
+    gap: 27px;
+  }
+
+  .vc-pets-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+  }
+
+  .vc-pets-toolbar-controls {
+    align-items: flex-start;
+  }
+
+  .vc-pets-search {
+    width: 280px;
+  }
+}
+
+@media (max-width: 850px) {
+  .vc-pets-main {
+    padding: 28px 22px 55px;
+  }
+
+  .vc-pets-toolbar-controls {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .vc-pets-search {
+    width: 100%;
+  }
+
+  .vc-pets-grid {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .vc-pets-layout {
+    flex-direction: column;
+  }
+
+  .vc-pets-main {
+    padding: 22px 16px 45px;
+    gap: 24px;
+  }
+
+  .vc-pets-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 19px;
+  }
+
+  .vc-pets-header h1 {
+    font-size: 30px;
+  }
+
+  .vc-pets-header p {
+    font-size: 13px;
+  }
+
+  .vc-pets-add-button {
+    width: 100%;
+  }
+
+  .vc-pets-summary {
+    min-height: 115px;
+    padding: 23px 21px;
+    border-radius: 20px;
+  }
+
+  .vc-pets-summary-icon {
+    width: 57px;
+    height: 57px;
+    font-size: 23px;
+  }
+
+  .vc-pets-summary-content h2 {
+    font-size: 31px;
+  }
+
+  .vc-pets-summary-decoration {
+    right: 20px;
+    font-size: 95px;
+  }
+
+  .vc-pets-toolbar {
+    gap: 16px;
+  }
+
+  .vc-pets-toolbar-heading h2 {
+    font-size: 19px;
+  }
+
+  .vc-pets-toolbar-heading span {
+    font-size: 11px;
+  }
+
+  .vc-pets-filters {
+    width: 100%;
+    gap: 8px;
+  }
+
+  .vc-pets-filter {
+    flex: 1;
+    padding: 11px 12px;
+    font-size: 12px;
+  }
+
+  .vc-pets-search {
+    width: 100%;
+  }
+
+  .vc-pets-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .vc-pets-card {
+    min-height: 420px;
+  }
+
+  .vc-pets-card-content {
+    padding: 17px 21px 22px;
+  }
+
+  .vc-pets-add-card {
+    min-height: 260px;
+  }
+
+  .vc-pets-message {
+    min-height: 280px;
+    padding: 30px 20px;
+  }
+}
+
+@media (max-width: 380px) {
+  .vc-pets-main {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .vc-pets-filter {
+    gap: 6px;
+    padding: 10px 8px;
+    font-size: 11px;
+  }
+
+  .vc-pets-details {
+    gap: 4px;
+    padding: 15px 6px;
+  }
+
+  .vc-pets-detail strong {
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vc-pets-main *,
+  .vc-pets-main *::before,
+  .vc-pets-main *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

@@ -1,0 +1,243 @@
+.manage-appointments {
+  display: flex;
+  min-height: 100vh;
+  background: #f5faf8;
+  color: #173f38;
+  font-family: "Manrope", sans-serif;
+}
+
+.manage-appointments * {
+  box-sizing: border-box;
+}
+
+.appointments-main {
+  flex: 1;
+  min-width: 0;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.ma-hero {
+  padding: 28px;
+  border-radius: 24px;
+  background: linear-gradient(120deg, #173f38, #087f70);
+  color: #fff;
+}
+
+.ma-hero h1 {
+  margin: 0 0 6px;
+  font-size: 30px;
+  font-weight: 800;
+  color: #fff;
+}
+
+.ma-hero p {
+  margin: 0;
+}
+
+.ma-tabs {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.ma-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  padding: 16px 20px;
+  border: 2px solid transparent;
+  border-radius: 22px;
+  background: #fff;
+  color: #173f38;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.ma-tab strong {
+  font-size: 28px;
+}
+
+.ma-tab.pending {
+  background: #fff2da;
+}
+
+.ma-tab.confirmed {
+  background: #e8f0ff;
+}
+
+.ma-tab.completed {
+  background: #e1f5ed;
+}
+
+.ma-tab.cancelled {
+  background: #fdebed;
+}
+
+.ma-tab.active {
+  border-color: #173f38;
+}
+
+.ma-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #e3ece9;
+  border-radius: 24px;
+}
+
+.ma-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 420px;
+  padding: 12px 18px;
+  border: 1px solid #cfded9;
+  border-radius: 24px;
+  color: #5f756e;
+}
+
+.ma-search:focus-within {
+  border-color: #087f70;
+}
+
+.ma-search input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #173f38;
+  font: inherit;
+}
+
+.ma-table-wrapper {
+  overflow-x: auto;
+}
+
+.ma-table {
+  width: 100%;
+  min-width: 860px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.ma-table th,
+.ma-table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #edf2ef;
+  text-align: left;
+}
+
+.ma-table th {
+  color: #5f756e;
+  font-size: 12px;
+}
+
+.ma-table small {
+  display: block;
+  color: #5f756e;
+  font-size: 12px;
+}
+
+.ma-pet {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ma-pet img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.ma-status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ma-status.pending {
+  background: #fff2e5;
+  color: #a45f16;
+}
+
+.ma-status.confirmed {
+  background: #e7efff;
+  color: #3565ad;
+}
+
+.ma-status.completed {
+  background: #e1f5ed;
+  color: #076b5e;
+}
+
+.ma-status.cancelled {
+  background: #fdebed;
+  color: #b53d4b;
+}
+
+.ma-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.ma-actions button {
+  padding: 9px 16px;
+  border: 1px solid #087f70;
+  border-radius: 20px;
+  background: #087f70;
+  color: #fff;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.ma-actions button.danger {
+  border-color: #b53d4b;
+  background: #fff;
+  color: #b53d4b;
+}
+
+.ma-actions button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+.ma-table td.ma-empty {
+  padding: 40px;
+  color: #5f756e;
+  text-align: center;
+}
+
+@media (max-width: 1100px) {
+  .ma-tabs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+  .manage-appointments {
+    flex-direction: column;
+  }
+
+  .appointments-main {
+    padding: 12px;
+  }
+
+  .ma-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
