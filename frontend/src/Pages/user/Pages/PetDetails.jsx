@@ -9,7 +9,6 @@ import "./PetDetails.css";
 import DashboardSidebar from "../../../Components/DashboardSidebar";
 import { getPetApi, editPetApi } from "../../../services/apiServices";
 
-// [name, label, extra input props]
 const FIELDS = [
   ["name", "Name", { required: true }],
   ["species", "Species", { required: true }],
